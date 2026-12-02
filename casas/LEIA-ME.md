@@ -9,7 +9,7 @@ Esta pasta é o site completo: a página principal com a lista de casas e, dentr
 
 Esta pasta fica dentro do projeto do site da Casa+ e é publicada junto com ele, em `dominio.com/casas/`. A página inicial do site lê o `config.js` desta pasta para mostrar as casas disponíveis, então incluir, tirar ou mudar o valor de uma casa aqui já atualiza as duas páginas. Não mude o nome nem o lugar do `config.js`, nem os campos de cada casa (`nome`, `link`, `imagem`, `dados`, `aPartirDe`).
 
-O endereço antigo (`apresentacao-casamais.netlify.app`) continua no ar com a versão publicada por último. Ele só muda se esta pasta for publicada lá de novo.
+O endereço antigo (`apresentacao-casamais.netlify.app`) só redireciona: qualquer link dele leva para a mesma página em `casamais.tec.br/casas/`. Não publique esta pasta lá.
 
 ## Como publicar
 

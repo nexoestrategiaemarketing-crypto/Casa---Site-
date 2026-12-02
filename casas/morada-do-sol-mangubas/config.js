@@ -23,7 +23,7 @@ window.SITE = {
     instagramUrl: "https://www.instagram.com/casamais.to/",
     instagramUsuario: "@casamais.to",
     email: "casamais.incorp@gmail.com",
-    enderecoUrl: "https://www.google.com/maps/search/?api=1&query=Rua+Mangubas,+Morada+do+Sol,+Palmas+-+TO,+77066-068"
+    enderecoUrl: "https://maps.app.goo.gl/hS1EeNkxPkfdHJms7"
   },
 
   fachada: {
@@ -91,6 +91,7 @@ window.SITE = {
         "Jardim de inverno",
         "Varanda",
         "Área de serviço",
+        "Casa com laje",
         "Vaga de garagem descoberta"
       ],
       botao: "Quero a Casa 1",
@@ -108,6 +109,7 @@ window.SITE = {
         "Jardim de inverno",
         "Varanda",
         "Área de serviço",
+        "Casa com laje",
         "Vaga de garagem descoberta"
       ],
       botao: "Quero a Casa 2",
@@ -124,6 +126,7 @@ window.SITE = {
         "Cozinha",
         "Varanda",
         "Área de serviço",
+        "Casa com laje",
         "Vaga de garagem descoberta"
       ],
       botao: "Quero a Casa 3",
@@ -148,7 +151,7 @@ window.SITE = {
     rua: "Rua Mangubas, Quadra 20, Lote 19",
     cidade: "Morada do Sol, Palmas/TO",
     botao: "Ver no mapa",
-    url: "https://www.google.com/maps/search/?api=1&query=Rua+Mangubas,+Morada+do+Sol,+Palmas+-+TO,+77066-068",
+    url: "https://maps.app.goo.gl/hS1EeNkxPkfdHJms7",
     creditoMapa: "© OpenStreetMap"
   }
 };

@@ -332,47 +332,50 @@
   }
 
   /* ---------- Simulador ---------- */
+  /* Mesmo cálculo do simulador do site antigo; os números vêm de config.js. */
   function estimar(valor, renda, fgts, idade) {
     var S = C.simulador, fx = S.faixas, f = fx[fx.length - 1];
     for (var i = 0; i < fx.length; i++) { if (renda <= fx[i].rendaAte) { f = fx[i]; break; } }
+    var juros = f.juros / 100, subsidioMax = f.subsidio, imovelMax = f.imovelAte;
 
-    /* Subsídio: cheio nas rendas mais baixas e menor conforme a renda sobe dentro da faixa. */
+    /* Subsídio: máximo nas rendas mais baixas, decresce até zerar no topo da faixa. */
     var subsidio = 0;
-    if (f.numero === 1) subsidio = f.subsidio * (1 - Math.max(0, renda - 2000) / 1400);
-    else if (f.numero === 2) subsidio = f.subsidio * (1 - (renda - fx[0].rendaAte) / (f.rendaAte - fx[0].rendaAte));
-    subsidio = Math.max(0, Math.min(subsidio, f.subsidio, valor * 0.4));
+    if (f.numero === 1) subsidio = Math.round(f.subsidio * (1 - Math.max(0, (renda - 2000)) / 1400));
+    else if (f.numero === 2) subsidio = Math.round(f.subsidio * (1 - (renda - fx[0].rendaAte) / (f.rendaAte - fx[0].rendaAte)));
+    subsidio = Math.max(0, Math.min(subsidio, subsidioMax, valor * 0.40));
 
     /* Prazo limitado pela idade. */
-    var n = limite((S.idadeLimite - idade) * 12, 60, S.prazoMaximo);
+    var n = Math.max(60, Math.min(S.prazoMaximo, (S.idadeLimite - idade) * 12));
+    var prazoReduzido = n < (S.prazoPadrao || S.prazoMaximo);
 
-    /* Entrada mínima depois do subsídio. O FGTS abate a entrada e, se sobrar, o saldo. */
-    var liquido = Math.max(0, valor - subsidio);
-    var entradaMin = liquido * S.entradaMinima;
-    var fgtsNaEntrada = Math.min(fgts, entradaMin);
+    /* Entrada mínima depois do subsídio; o FGTS abate a entrada e, se sobrar, o saldo. */
+    var valorLiq = Math.max(0, valor - subsidio);
+    var entradaMin = valorLiq * S.entradaMinima;
+    var fgtsEntrada = Math.min(fgts, entradaMin);
     var fgtsExtra = Math.max(0, fgts - entradaMin);
-    var entrada = Math.max(0, entradaMin - fgtsNaEntrada);
-    var financiado = Math.max(0, liquido * (1 - S.entradaMinima) - fgtsExtra);
+    var entradaCash = Math.max(0, entradaMin - fgtsEntrada);
+    var financiado = Math.max(0, valorLiq * (1 - S.entradaMinima) - fgtsExtra);
 
     /* Tabela Price, com seguros e taxa de administração. */
-    var j = f.juros / 100 / 12, pot = Math.pow(1 + j, n);
+    var j = juros / 12, pot = Math.pow(1 + j, n);
     var fator = j > 0 ? (j * pot) / (pot - 1) : 1 / n;
-    function parcelaDe(v) { return v * fator + v * S.seguroMensal + S.taxaMensal; }
+    function total(v) { return v * fator + v * S.seguroMensal + S.taxaMensal; }
 
-    /* Se a parcela passar do limite da renda, a entrada precisa ser maior. */
-    var teto = Math.floor(renda * S.parcelaSobreRenda), entradaExtra = 0;
-    if (parcelaDe(financiado) > teto && financiado > 0) {
-      var maximo = Math.max(0, (teto - S.taxaMensal) / (fator + S.seguroMensal));
-      entradaExtra = Math.round(Math.max(0, financiado - maximo));
+    /* Se a parcela com a entrada mínima passar de 30% da renda, aumenta a entrada. */
+    var parcelaMax = Math.floor(renda * S.parcelaSobreRenda), entradaExtra = 0;
+    if (total(financiado) > parcelaMax && financiado > 0) {
+      var financiadoMax = Math.max(0, (parcelaMax - S.taxaMensal) / (fator + S.seguroMensal));
+      entradaExtra = Math.round(Math.max(0, financiado - financiadoMax));
       financiado = Math.max(0, financiado - entradaExtra);
     }
-    var parcela = parcelaDe(financiado), comprometido = parcela / renda;
+    var parcela = total(financiado), comprometido = parcela / renda;
     return {
-      faixa: f.numero, juros: f.juros, imovelAte: f.imovelAte,
+      faixa: f.numero, juros: +(juros * 100).toFixed(2), imovelAte: imovelMax,
       subsidio: Math.round(subsidio), financiado: Math.round(financiado),
-      entrada: Math.round(entrada + entradaExtra), entradaExtra: entradaExtra,
-      parcela: Math.round(parcela), meses: n, prazoReduzido: n < S.prazoMaximo,
-      comprometido: Math.round(comprometido * 100), acimaDoTeto: valor > f.imovelAte,
-      viavel: comprometido <= S.parcelaSobreRenda + 0.005 && renda >= S.rendaMinima && valor <= f.imovelAte && financiado > 0
+      entrada: Math.round(entradaCash + entradaExtra), entradaExtra: entradaExtra,
+      parcela: Math.round(parcela), meses: n, prazoReduzido: prazoReduzido,
+      comprometido: Math.round(comprometido * 100), acimaDoTeto: valor > imovelMax,
+      viavel: comprometido <= S.parcelaSobreRenda && renda >= S.rendaMinima && valor <= imovelMax && financiado > 0
     };
   }
 

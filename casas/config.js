@@ -5,7 +5,7 @@
   salve uma foto em assets/img e copie um dos blocos de "casas".
   Para retirar um empreendimento vendido, apague o bloco dele.
   A ordem na página é automática, do mais barato para o mais caro (pelo "aPartirDe").
-  A faixa do Minha Casa Minha Vida sai do valor: até 275 mil Faixas 1 e 2,
+  A faixa do Minha Casa Minha Vida sai do valor: até 255 mil Faixas 1 e 2,
   até 400 mil Faixa 3, até 600 mil Faixa 4. Para escrever outra, use
   faixa: "Faixa 2" no bloco da casa; para esconder, faixa: "".
 */
@@ -63,6 +63,16 @@ window.HUB = {
       pronta: false,
       dados: ["3 casas disponíveis", "2 quartos com suíte", "Palmas/TO"],
       aPartirDe: "250 mil"
+    },
+    {
+      nome: ["Morada do Sol", "Aroeiras"],
+      link: "morada-do-sol-aroeiras/",
+      imagem: "assets/img/aroeiras.webp",
+      alt: "Fachada ilustrativa do Morada do Sol Aroeiras, com quatro casas térreas de esquina.",
+      situacao: "Lançamento",
+      pronta: false,
+      dados: ["4 casas disponíveis", "2 quartos", "Palmas/TO"],
+      aPartirDe: "240 mil"
     }
   ],
 

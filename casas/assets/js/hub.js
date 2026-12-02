@@ -25,14 +25,14 @@
     return n;
   }
 
-  /* Faixa do Minha Casa Minha Vida pelo teto de valor do imóvel (tabela de 2026).
+  /* Faixa do Minha Casa Minha Vida pelo teto de valor do imóvel (faixas de Palmas).
      Para trocar à mão, preencha "faixa" no bloco da casa em config.js. */
   function faixa(c) {
     if (c.faixa === '' || c.faixa === false) return '';
     if (c.faixa) return c.faixa;
     var v = preco(c.aPartirDe);
     if (!v) return '';
-    if (v <= 275000) return 'Faixas 1 e 2';
+    if (v <= 255000) return 'Faixas 1 e 2';
     if (v <= 400000) return 'Faixa 3';
     if (v <= 600000) return 'Faixa 4';
     return '';
