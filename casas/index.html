@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Casas disponíveis | Casa+</title>
+<meta name="description" content="Escolha uma casa em Palmas/TO e conheça por dentro.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Casa+">
+<meta property="og:title" content="Casas disponíveis | Casa+">
+<meta property="og:description" content="Escolha uma casa em Palmas/TO e conheça por dentro.">
+<meta property="og:url" content="https://casamais.tec.br/casas/">
+<meta property="og:image" content="https://casamais.tec.br/casas/assets/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fachada de casas da Casa+ em Palmas/TO.">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="assets/fontes/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fontes.css">
+<link rel="stylesheet" href="assets/css/hub.css">
+<style>html,body{margin:0;height:100%;background:#000}</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript>
+  <p style="color:#fff;font-family:sans-serif;padding:24px">Casa+. Para ver as casas disponíveis, ative o JavaScript ou fale com a gente no <a style="color:#fff" href="https://api.whatsapp.com/send?phone=5563992324571">WhatsApp</a>.</p>
+</noscript>
+<script src="config.js"></script>
+<script src="assets/js/marca.js"></script>
+<script src="assets/js/hub.js"></script>
+<script>
+  document.getElementById('app').innerHTML = CasaHub.montar(HUB, MARCA);
+  CasaHub.animar();
+</script>
+</body>
+</html>

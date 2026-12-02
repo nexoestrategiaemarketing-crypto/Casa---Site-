@@ -7,3 +7,6 @@ assets/_originals/
 # Dependências e uploads locais
 node_modules/
 uploads/
+
+# Ligação local com o Netlify (não vai para o repositório)
+.netlify/

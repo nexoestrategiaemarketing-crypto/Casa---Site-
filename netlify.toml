@@ -1,14 +1,20 @@
+# Site estático: não há etapa de build. O Netlify publica a pasta como está.
 [build]
-  command = "npm run build"
+  command = "echo 'Site estatico, sem build.'"
   publish = "."
 
-# Cache longo para bibliotecas e imagens (raramente mudam)
+# Cache longo só para o que não muda de nome: fontes, bibliotecas e imagens.
 [[headers]]
-  for = "/vendor/*"
+  for = "/assets/fontes/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
 [[headers]]
-  for = "/assets/*"
+  for = "/assets/js/vendor/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/img/*"
   [headers.values]
     Cache-Control = "public, max-age=2592000"

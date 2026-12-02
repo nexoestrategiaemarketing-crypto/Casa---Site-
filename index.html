@@ -1,9 +1,25 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Casa+</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Casa+ | A casa que muda sua história</title>
+<meta name="description" content="Casas em Palmas/TO pelo Minha Casa Minha Vida, com parcela que cabe no bolso e atendimento do primeiro contato até a chave na mão. Simule sua parcela.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Casa+">
+<meta property="og:title" content="Casa+ | A casa que muda sua história">
+<meta property="og:description" content="Casas em Palmas/TO pelo Minha Casa Minha Vida. Simule sua parcela e conheça as casas disponíveis.">
+<meta property="og:url" content="https://casamais.tec.br/">
+<meta property="og:image" content="https://casamais.tec.br/assets/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Família sorrindo em frente à casa nova.">
+<meta name="twitter:card" content="summary_large_image">
+
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-H1SZ8WZLNX"></script>
 <script>
@@ -12,58 +28,492 @@
   gtag('js', new Date());
   gtag('config', 'G-H1SZ8WZLNX');
 </script>
+
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --bordo:#722020;--bordo-dark:#501515;--bordo-light:#A13030;--bordo-soft:#F4E6E6;
-    --ink:#0A0A0A;--ink-2:#3A3A3A;--ink-3:#6A6A6A;--line:#E6E4E4;--line-2:#F0EEEE;
-    --gray-brand:#CCCACA;--paper:#FAF9F7;--paper-2:#F1EFED;--white:#FFFFFF;
-    --success:oklch(0.58 0.12 155);--whats:#25D366;--radius:14px;--radius-lg:22px;
-    --shadow-sm:0 1px 2px rgba(20,12,8,.04),0 1px 1px rgba(20,12,8,.03);
-    --shadow-md:0 4px 16px -4px rgba(20,12,8,.08),0 2px 6px rgba(20,12,8,.04);
-    --shadow-lg:0 20px 40px -12px rgba(20,12,8,.18),0 6px 16px -6px rgba(20,12,8,.08);
-  }
-  *{box-sizing:border-box}html,body{margin:0;padding:0}html{scroll-behavior:smooth}
-  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-size:16px;line-height:1.55}
-  h1,h2,h3,h4,h5{font-family:'Archivo',system-ui,sans-serif;letter-spacing:-.03em;margin:0;font-weight:700;line-height:1.05}
-  .sans{font-family:'Inter',sans-serif !important}
-  p{margin:0}a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer;border:0;background:none}
-  img{display:block;max-width:100%}input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
-  :focus-visible{outline:2px solid var(--bordo);outline-offset:2px;border-radius:6px}
-  ::selection{background:var(--bordo);color:#fff}
-  #root{overflow:hidden}
-  .wrap{max-width:1240px;margin:0 auto;padding:0 28px}
-  @media(max-width:720px){.wrap{padding:0 18px}}
-  .scroll-x::-webkit-scrollbar{height:6px}.scroll-x::-webkit-scrollbar-thumb{background:var(--line);border-radius:10px}
-  .noise{position:relative}.noise::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.3  0 0 0 0 0.2  0 0 0 0 0.1  0 0 0 0.06 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>")}
-  @keyframes pulse-dot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.85)}}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  @keyframes slide-up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-  @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-  @keyframes float-up{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-  @keyframes reveal{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
-  @keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
-  @keyframes count-up{from{opacity:0;transform:translateY(20px) scale(.95)}to{opacity:1;transform:translateY(0) scale(1)}}
-  @keyframes draw-line{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
-  .reveal-on-scroll{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
-  .reveal-on-scroll.in-view{opacity:1;transform:translateY(0)}
-  .wfloat{position:fixed;right:22px;bottom:22px;z-index:60;background:var(--whats);color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 32px -8px rgba(37,211,102,.55);transition:transform .2s ease}
-  .wfloat:hover{transform:scale(1.07)}
-  .wfloat .pulse{position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--whats);opacity:.5;animation:pulse-ring 2s ease-out infinite}
-  @keyframes pulse-ring{0%{transform:scale(.9);opacity:.6}100%{transform:scale(1.4);opacity:0}}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=swap">
+<link rel="preload" href="assets/img/familia.webp" as="image" type="image/webp">
+<link rel="preload" href="assets/fontes/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=17">
+<script>document.documentElement.className = 'js';</script>
 </head>
 <body>
-<div id="root"></div>
 
-<script src="vendor/react.production.min.js"></script>
-<script src="vendor/react-dom.production.min.js"></script>
-<script src="app.bundle.js?v=1"></script>
+<svg class="defs" aria-hidden="true" width="0" height="0">
+  <defs>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="M7 17 17 7"></path><path d="M8.6 7H17v8.4"></path></symbol>
+    <symbol id="i-baixo" viewBox="0 0 24 24"><path d="M12 5v14"></path><path d="M6 13l6 6 6-6"></path></symbol>
+    <symbol id="i-lado" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.9L3.6 20.4l4.1-1.1A8.5 8.5 0 1 0 12 3.5Z"></path><path d="M9.1 8.5c.3-.3.8-.3 1 .1l.7 1.4c.1.3.1.6-.1.8l-.5.6c.5 1 1.3 1.8 2.4 2.4l.6-.5c.2-.2.5-.2.8-.1l1.4.7c.4.2.4.7.1 1-.6.7-1.5 1-2.4.8-2.6-.6-4.6-2.6-5.2-5.1-.2-.9.1-1.6.7-2.1Z" fill="currentColor" stroke="none"></path></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.6" y="3.6" width="16.8" height="16.8" rx="5"></rect><circle cx="12" cy="12" r="3.9"></circle><path d="M17 7h.01"></path></symbol>
+    <symbol id="i-email" viewBox="0 0 24 24"><rect x="3.2" y="5.4" width="17.6" height="13.2" rx="3.2"></rect><path d="M4.2 8l7.8 5.6L19.8 8"></path></symbol>
+    <symbol id="i-local" viewBox="0 0 24 24"><path d="M12 20.8s-7-6-7-11.2a7 7 0 0 1 14 0c0 5.2-7 11.2-7 11.2Z"></path><path d="M9 10.7l3-2.8 3 2.8"></path></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4"></circle><path d="M12 7.4V12l3 2"></path></symbol>
+    <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14"></path><path d="M5 12h14"></path></symbol>
+    <symbol id="i-certo" viewBox="0 0 24 24"><path d="M5 12.6l4.4 4.4L19 7.4"></path></symbol>
+    <pattern id="serra-bordo" width="96" height="24" patternUnits="userSpaceOnUse"><path class="tinta-bordo" d="M0 24.5L48 0.5L96 24.5Z"></path></pattern>
+    <pattern id="serra-preto" width="96" height="24" patternUnits="userSpaceOnUse"><path class="tinta-preto" d="M0 24.5L48 0.5L96 24.5Z"></path></pattern>
+    <pattern id="serra-cinza" width="96" height="24" patternUnits="userSpaceOnUse"><path class="tinta-cinza" d="M0 24.5L48 0.5L96 24.5Z"></path></pattern>
+    <!-- Pattern da marca: duas colunas de faixas diagonais, medidas do manual. -->
+    <pattern id="chevron" width="195.2" height="74.73" patternUnits="userSpaceOnUse" patternTransform="scale(.62)">
+      <g class="chevron__tinta">
+        <polygon points="97.6,37.36 0,85.74 0,48.38 97.6,0"></polygon>
+        <polygon points="97.6,37.36 0,85.74 0,48.38 97.6,0" transform="translate(0 -74.73)"></polygon>
+        <polygon points="97.6,74.55 195.2,122.92 195.2,85.55 97.6,37.18"></polygon>
+        <polygon points="97.6,74.55 195.2,122.92 195.2,85.55 97.6,37.18" transform="translate(0 -74.73)"></polygon>
+      </g>
+    </pattern>
+  </defs>
+</svg>
 
+<a class="pular" href="#casas">Ir para as casas</a>
+
+<!-- ============ TOPO FIXO ============ -->
+<header class="topo" id="cabecalho">
+  <a class="topo__logo" href="#inicio" aria-label="Casa+, início" data-logo></a>
+  <nav class="topo__nav" aria-label="Seções">
+    <a href="#casas">Casas</a>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#simulador">Simulador</a>
+    <a href="#time">Time</a>
+    <a href="#entregas">Entregas</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="topo__cta" href="#simulador">Simular<svg class="icone"><use href="#i-seta"></use></svg></a>
+  <button class="topo__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="topo__menu-txt">Menu</span><span class="topo__traco" aria-hidden="true"></span></button>
+</header>
+
+<nav class="menu" id="menu" aria-label="Menu" hidden>
+  <ul class="menu__lista">
+    <li><a href="#casas"><span class="ln"><span class="ln__t">Casas</span></span></a></li>
+    <li><a href="#como-funciona"><span class="ln"><span class="ln__t">Como funciona</span></span></a></li>
+    <li><a href="#simulador"><span class="ln"><span class="ln__t">Simulador</span></span></a></li>
+    <li><a href="#time"><span class="ln"><span class="ln__t">Time</span></span></a></li>
+    <li><a href="#entregas"><span class="ln"><span class="ln__t">Entregas</span></span></a></li>
+    <li><a href="#duvidas"><span class="ln"><span class="ln__t">Dúvidas</span></span></a></li>
+  </ul>
+  <a class="cta cta--branco menu__zap" data-zap href="#">Falar no WhatsApp<svg class="icone"><use href="#i-zap"></use></svg></a>
+  <span class="menu__grafismo" data-grafismo aria-hidden="true"></span>
+</nav>
+
+<main>
+
+<!-- ============ ABERTURA ============ -->
+<section class="abre" id="inicio">
+  <div class="abre__foto">
+    <img src="assets/img/familia.webp" alt="Família sorrindo em frente à casa nova, com a filha segurando as chaves." width="1024" height="1024" fetchpriority="high" decoding="async">
+  </div>
+  <div class="abre__corpo">
+    <div class="abre__texto">
+      <p class="olho abre__olho"><span>Minha Casa Minha Vida <i>|</i> Palmas/TO</span></p>
+      <h1 class="abre__titulo">
+        <span class="ln"><span class="ln__t">Pare de pagar</span></span>
+        <span class="ln"><span class="ln__t">aluguel.</span></span>
+        <span class="ln"><span class="ln__t">Comece a pagar</span></span>
+        <span class="ln"><span class="ln__t">a sua casa.</span></span>
+      </h1>
+      <p class="abre__sub">Casas prontas ou na planta em Palmas, com parcela que cabe no bolso, subsídio do governo e atendimento humano do primeiro contato até a chave na mão.</p>
+      <div class="abre__acoes">
+        <a class="cta cta--branco" href="#simulador">Simular minha parcela<svg class="icone"><use href="#i-seta"></use></svg></a>
+        <a class="cta cta--contorno" data-zap href="#">Falar no WhatsApp<svg class="icone"><use href="#i-zap"></use></svg></a>
+      </div>
+    </div>
+    <dl class="abre__numeros">
+      <div><dt>famílias que saíram do aluguel</dt><dd>+<span data-conta="100">100</span></dd></div>
+      <div><dt>anos construindo em Palmas</dt><dd><span data-conta="6">6</span></dd></div>
+      <div class="abre__subsidio"><dt>de subsídio do governo para a sua casa</dt><dd><small>até R$</small><span data-conta="49500">49.500</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ FAIXA ============ -->
+<div class="faixa" aria-hidden="true">
+  <div class="faixa__trilho">
+    <div class="faixa__grupo">
+      <span>A casa que muda sua história</span><i data-simbolo></i>
+      <span>Qualidade, cuidado e preço justo</span><i data-simbolo></i>
+      <span>A casa que muda sua história</span><i data-simbolo></i>
+      <span>Qualidade, cuidado e preço justo</span><i data-simbolo></i>
+    </div>
+    <div class="faixa__grupo">
+      <span>A casa que muda sua história</span><i data-simbolo></i>
+      <span>Qualidade, cuidado e preço justo</span><i data-simbolo></i>
+      <span>A casa que muda sua história</span><i data-simbolo></i>
+      <span>Qualidade, cuidado e preço justo</span><i data-simbolo></i>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ALUGUEL ============ -->
+<section class="secao secao--cinza aluguel" id="aluguel">
+  <div class="caixa">
+    <div class="aluguel__topo" data-ver>
+      <div>
+        <p class="olho">Para quem quer sair do aluguel</p>
+        <h2 class="titulo">
+          <span class="ln"><span class="ln__t">Todo mês,</span></span>
+          <span class="ln"><span class="ln__t">o aluguel leva</span></span>
+          <span class="ln"><span class="ln__t">um pedaço do</span></span>
+          <span class="ln"><span class="ln__t">seu sonho.</span></span>
+        </h2>
+      </div>
+      <p class="aluguel__texto surge">A boa notícia: em Palmas, famílias com renda de até <strong>R$ 13.000</strong> podem financiar a casa própria pelo Minha Casa Minha Vida, com subsídio do governo e parcela <strong>menor que o aluguel</strong> que pagam hoje.</p>
+    </div>
+    <ol class="dores" data-ver>
+      <li class="surge" style="--i:0"><span class="dores__n">01</span><div><h3>10 anos pagando aluguel</h3><p>Mais de R$ 100 mil que foram embora. Você poderia ter pago boa parte da casa.</p></div></li>
+      <li class="surge" style="--i:1"><span class="dores__n">02</span><div><h3>“Não vai ser aprovado”</h3><p>A burocracia assusta, mas a gente resolve os papéis no seu lugar.</p></div></li>
+      <li class="surge" style="--i:2"><span class="dores__n">03</span><div><h3>Medo de não caber no bolso</h3><p>Parcela fixa, sem surpresas. Cabe no orçamento de quem ganha a partir de 1 salário mínimo.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ CASAS ============ -->
+<section class="secao secao--preto casas" id="casas">
+  <span class="casas__grafismo" data-grafismo aria-hidden="true"></span>
+  <div class="caixa">
+    <div class="cabeca" data-ver>
+      <div>
+        <p class="olho">Disponíveis agora <span id="casas-conta"></span></p>
+        <h2 class="titulo titulo--grande">
+          <span class="ln"><span class="ln__t">Casas</span></span>
+          <span class="ln"><span class="ln__t">disponíveis</span></span>
+        </h2>
+      </div>
+      <div class="cabeca__lado surge">
+        <p>Todas financiáveis pelo Minha Casa Minha Vida. Abra a apresentação e conheça cada casa por dentro.</p>
+        <div class="setas" aria-hidden="true">
+          <button type="button" data-trilho-ant="trilho-casas" tabindex="-1"><svg class="icone"><use href="#i-lado"></use></svg></button>
+          <button type="button" data-trilho-prox="trilho-casas" tabindex="-1"><svg class="icone"><use href="#i-lado"></use></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="trilho trilho--casas" id="trilho-casas" aria-live="polite">
+    <div class="casa casa--espera" aria-hidden="true"></div>
+    <div class="casa casa--espera" aria-hidden="true"></div>
+    <div class="casa casa--espera" aria-hidden="true"></div>
+  </div>
+  <div class="caixa">
+    <div class="casas__pe" data-ver>
+      <p class="surge">Quer ver outras opções? <span>A gente mostra o catálogo completo.</span></p>
+      <div class="casas__botoes surge" style="--i:1">
+        <a class="cta cta--contorno" id="casas-todas" href="casas/">Ver todas as casas<svg class="icone"><use href="#i-seta"></use></svg></a>
+        <a class="cta cta--branco" data-zap="Olá! Quero ver o catálogo completo de casas da Casa+." href="#">Pedir catálogo<svg class="icone"><use href="#i-zap"></use></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMO FUNCIONA ============ -->
+<section class="secao secao--cinza passos" id="como-funciona">
+  <div class="caixa passos__grade">
+    <div class="passos__fixo" data-ver>
+      <p class="olho">Como funciona</p>
+      <h2 class="titulo">
+        <span class="ln"><span class="ln__t">5 passos.</span></span>
+        <span class="ln"><span class="ln__t">Sem mistério.</span></span>
+      </h2>
+      <p class="passos__texto surge">Da primeira conversa até o dia da mudança, a Casa+ faz o caminho com você.</p>
+      <a class="cta cta--bordo passos__cta surge" style="--i:1" href="#simulador">Começar pelo simulador<svg class="icone"><use href="#i-seta"></use></svg></a>
+    </div>
+    <ol class="passos__lista">
+      <li class="passo"><span class="passo__n">01</span><div class="passo__corpo"><p class="passo__tempo">2 minutos</p><h3>Pré-cadastro</h3><p>Você preenche o simulador em 2 minutos. A gente responde no WhatsApp.</p></div></li>
+      <li class="passo"><span class="passo__n">02</span><div class="passo__corpo"><p class="passo__tempo">No mesmo dia</p><h3>Simulação real</h3><p>Calculamos sua parcela, subsídio e FGTS. Você vê exatamente o que vai pagar.</p></div></li>
+      <li class="passo"><span class="passo__n">03</span><div class="passo__corpo"><p class="passo__tempo">5 a 20 dias</p><h3>Aprovação na Caixa</h3><p>Cuidamos da documentação com você. Sem correr em banco.</p></div></li>
+      <li class="passo"><span class="passo__n">04</span><div class="passo__corpo"><p class="passo__tempo">1 semana</p><h3>Escolha da casa</h3><p>Você visita as casas e escolhe a que combina com a sua família.</p></div></li>
+      <li class="passo"><span class="passo__n">05</span><div class="passo__corpo"><p class="passo__tempo">Até 45 dias</p><h3>Chave na mão</h3><p>Assinatura, entrega e registro. Mudança na semana seguinte.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ VANTAGENS ============ -->
+<section class="secao secao--bordo vantagens" id="vantagens">
+  <svg class="serra serra--topo" aria-hidden="true"><rect width="100%" height="100%" fill="url(#serra-bordo)"></rect></svg>
+  <div class="caixa vantagens__grade">
+    <div data-ver>
+      <p class="olho">Minha Casa Minha Vida</p>
+      <h2 class="titulo">
+        <span class="ln"><span class="ln__t">O programa</span></span>
+        <span class="ln"><span class="ln__t">a seu favor.</span></span>
+      </h2>
+      <ul class="vantagens__lista">
+        <li class="surge" style="--i:0"><span>+</span><div><h3>Subsídio de até R$ 49.500</h3><p>Do governo federal, sem pagar de volta.</p></div></li>
+        <li class="surge" style="--i:1"><span>+</span><div><h3>FGTS como entrada</h3><p>Use o seu saldo. Não precisa ter dinheiro na poupança.</p></div></li>
+        <li class="surge" style="--i:2"><span>+</span><div><h3>Parcelas fixas por até 35 anos</h3><p>Sem surpresa no meio do caminho.</p></div></li>
+        <li class="surge" style="--i:3"><span>+</span><div><h3>Juros a partir de 4% ao ano</h3><p>A menor taxa do mercado habitacional, na Faixa 1 do programa.</p></div></li>
+      </ul>
+      <span class="vantagens__selo surge" style="--i:4" data-selo></span>
+    </div>
+    <div class="vantagens__pattern" aria-hidden="true"><svg class="vantagens__faixas"><rect width="100%" height="100%" fill="url(#chevron)"></rect></svg></div>
+  </div>
+</section>
+
+<!-- ============ SIMULADOR ============ -->
+<section class="secao secao--preto simula" id="simulador">
+  <div class="caixa simula__grade">
+    <div class="simula__lado" data-ver>
+      <p class="olho">Gratuito e sem compromisso</p>
+      <h2 class="titulo">
+        <span class="ln"><span class="ln__t">Simule sua</span></span>
+        <span class="ln"><span class="ln__t">parcela em</span></span>
+        <span class="ln"><span class="ln__t">2 minutos.</span></span>
+      </h2>
+      <ul class="simula__pontos">
+        <li class="surge" style="--i:0"><svg class="icone"><use href="#i-certo"></use></svg>Você descobre sua parcela e o subsídio disponível</li>
+        <li class="surge" style="--i:1"><svg class="icone"><use href="#i-certo"></use></svg>Um consultor ajuda com toda a papelada</li>
+        <li class="surge" style="--i:2"><svg class="icone"><use href="#i-certo"></use></svg>Aprovação na Caixa em 5 a 20 dias úteis</li>
+      </ul>
+      <a class="simula__zap surge" style="--i:3" data-zap href="#"><svg class="icone"><use href="#i-zap"></use></svg><span>Prefere conversar? <strong data-fone>(63) 99232-4571</strong></span></a>
+    </div>
+
+    <div class="sim" id="sim" data-ver>
+      <div class="sim__etapas" aria-hidden="true"><span class="ativo"></span><span></span><span></span></div>
+
+      <!-- Etapa 1: valores e resultado ao vivo -->
+      <div class="sim__tela" data-tela="1">
+        <h3 class="sim__titulo">Ajuste os valores</h3>
+        <div class="sim__campos">
+          <label class="regua"><span class="regua__topo"><span>Valor da casa</span><output id="o-preco"></output></span><input type="range" id="r-preco" min="200000" max="600000" step="5000" value="220000"></label>
+          <label class="regua"><span class="regua__topo"><span>Renda familiar</span><output id="o-renda"></output></span><input type="range" id="r-renda" min="1621" max="13000" step="1" value="3000"></label>
+          <label class="regua"><span class="regua__topo"><span>Saldo de FGTS (aproximado)</span><output id="o-fgts"></output></span><input type="range" id="r-fgts" min="0" max="60000" step="500" value="5000"></label>
+          <label class="regua"><span class="regua__topo"><span>Sua idade</span><output id="o-idade"></output></span><input type="range" id="r-idade" min="18" max="70" step="1" value="35"></label>
+        </div>
+
+        <div class="sim__resultado" aria-live="polite">
+          <div class="sim__principal">
+            <p class="sim__rotulo" id="s-rotulo">Parcela a partir de</p>
+            <p class="sim__parcela"><small>R$</small><span id="s-parcela">0</span><em>/mês</em></p>
+            <p class="sim__nota" id="s-prazo"></p>
+          </div>
+          <dl class="sim__numeros">
+            <div><dt>Subsídio estimado</dt><dd id="s-subsidio"></dd></div>
+            <div><dt>Entrada em dinheiro</dt><dd id="s-entrada"></dd></div>
+            <div><dt>Valor financiado</dt><dd id="s-financiado"></dd></div>
+            <div><dt>Renda comprometida</dt><dd id="s-comprometido"></dd></div>
+          </dl>
+          <p class="sim__faixa" id="s-faixa"></p>
+          <p class="sim__aviso" id="s-aviso" hidden></p>
+        </div>
+
+        <button class="cta cta--bordo sim__botao" type="button" id="sim-avanca">Receber proposta completa<svg class="icone"><use href="#i-seta"></use></svg></button>
+        <p class="sim__obs">Estimativa aproximada. Os valores podem variar conforme a análise da Caixa.</p>
+      </div>
+
+      <!-- Etapa 2: contato -->
+      <form class="sim__tela" data-tela="2" id="sim-form" hidden novalidate>
+        <h3 class="sim__titulo">Como a gente te chama?</h3>
+        <p class="sim__texto">Um consultor fala com você pelo WhatsApp com a proposta completa.</p>
+        <div class="sim__campos">
+          <label class="campo"><span>Seu nome</span><input type="text" id="f-nome" name="nome" autocomplete="name" placeholder="Maria Silva" required></label>
+          <label class="campo"><span>WhatsApp</span><input type="tel" id="f-zap" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(63) 99999-9999" required></label>
+          <label class="campo"><span>Cidade</span><input type="text" id="f-cidade" name="cidade" autocomplete="address-level2" value="Palmas"></label>
+        </div>
+        <p class="sim__erro" id="sim-erro" role="alert" hidden></p>
+        <div class="sim__linha">
+          <button class="sim__voltar" type="button" id="sim-volta">Voltar</button>
+          <button class="cta cta--bordo sim__botao" type="submit" id="sim-envia">Enviar e falar com consultor<svg class="icone"><use href="#i-seta"></use></svg></button>
+        </div>
+        <p class="sim__obs">Ao enviar, você concorda em receber o contato da Casa+. Seus dados ficam protegidos (LGPD).</p>
+      </form>
+
+      <!-- Etapa 3: pronto -->
+      <div class="sim__tela sim__tela--fim" data-tela="3" hidden>
+        <span class="sim__ok" aria-hidden="true"><svg class="icone"><use href="#i-certo"></use></svg></span>
+        <h3 class="sim__titulo" id="sim-fim-titulo" tabindex="-1">Recebemos!</h3>
+        <p class="sim__texto" id="sim-fim-texto"></p>
+        <a class="cta cta--bordo sim__botao" id="sim-fim-zap" href="#" target="_blank" rel="noopener">Adiantar a conversa no WhatsApp<svg class="icone"><use href="#i-zap"></use></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIME ============ -->
+<section class="secao secao--cinza time" id="time">
+  <div class="caixa">
+    <div class="cabeca" data-ver>
+      <div>
+        <p class="olho">Quem faz acontecer</p>
+        <h2 class="titulo">
+          <span class="ln"><span class="ln__t">Pessoas reais.</span></span>
+          <span class="ln"><span class="ln__t">Comprometidas</span></span>
+          <span class="ln"><span class="ln__t">com você.</span></span>
+        </h2>
+      </div>
+      <p class="cabeca__lado surge">A Casa+ é formada por um time local, que conhece Palmas e entende o que uma família precisa para conquistar a casa própria.</p>
+    </div>
+  </div>
+  <div class="trilho trilho--time" id="trilho-time" data-ver>
+    <article class="pessoa surge" style="--i:0">
+      <div class="pessoa__foto"><img src="assets/img/time-edson.webp" alt="Edson Júnior" width="734" height="1100" loading="lazy" decoding="async"></div>
+      <div class="pessoa__corpo"><h3>Edson Júnior</h3><p class="pessoa__cargo">Diretor Administrativo</p></div>
+    </article>
+    <article class="pessoa surge" style="--i:1">
+      <div class="pessoa__foto"><img src="assets/img/time-jose-victor.webp" alt="José Victor" width="1100" height="734" loading="lazy" decoding="async"></div>
+      <div class="pessoa__corpo"><h3>José Victor</h3><p class="pessoa__cargo">Diretor de Operações</p></div>
+    </article>
+    <article class="pessoa surge" style="--i:2">
+      <div class="pessoa__foto"><img src="assets/img/time-railton.webp" alt="Railton Pires" width="734" height="1100" loading="lazy" decoding="async"></div>
+      <div class="pessoa__corpo"><h3>Railton Pires</h3><p class="pessoa__cargo">Diretor de Operações</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ ENTREGAS ============ -->
+<section class="secao secao--preto entregas" id="entregas">
+  <div class="caixa">
+    <div class="cabeca" data-ver>
+      <div>
+        <p class="olho">Momentos reais</p>
+        <h2 class="titulo">
+          <span class="ln"><span class="ln__t">Famílias que já</span></span>
+          <span class="ln"><span class="ln__t">realizaram</span></span>
+          <span class="ln"><span class="ln__t">o sonho.</span></span>
+        </h2>
+      </div>
+      <div class="cabeca__lado surge">
+        <p>Cada chave entregue é uma história que muda. Essas são algumas das nossas favoritas.</p>
+        <div class="setas" aria-hidden="true">
+          <button type="button" data-trilho-ant="trilho-entregas" tabindex="-1"><svg class="icone"><use href="#i-lado"></use></svg></button>
+          <button type="button" data-trilho-prox="trilho-entregas" tabindex="-1"><svg class="icone"><use href="#i-lado"></use></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="trilho trilho--entregas" id="trilho-entregas" data-ver>
+    <figure class="entrega surge" style="--i:0"><img src="assets/img/entrega-1.webp" alt="Família recebendo a chave da casa nova com a equipe da Casa+." width="825" height="1100" loading="lazy" decoding="async"></figure>
+    <figure class="entrega surge" style="--i:1"><img src="assets/img/entrega-2.webp" alt="Cliente comemorando a entrega das chaves com a equipe da Casa+." width="825" height="1100" loading="lazy" decoding="async"></figure>
+    <figure class="entrega surge" style="--i:2"><img src="assets/img/entrega-3.webp" alt="Família com a chave simbólica na entrega da casa." width="825" height="1100" loading="lazy" decoding="async"></figure>
+    <figure class="entrega surge" style="--i:3"><img src="assets/img/entrega-4.webp" alt="Família feliz na entrega da casa própria." width="825" height="1100" loading="lazy" decoding="async"></figure>
+    <figure class="entrega surge" style="--i:4"><img src="assets/img/entrega-5.webp" alt="Entrega de chave, a conquista da casa própria." width="825" height="1100" loading="lazy" decoding="async"></figure>
+  </div>
+  <div class="caixa">
+    <p class="entregas__pe" data-ver><span class="surge">Você pode ser o próximo.</span> <a class="surge" style="--i:1" href="#simulador">Simular agora<svg class="icone"><use href="#i-seta"></use></svg></a></p>
+  </div>
+</section>
+
+<!-- ============ DÚVIDAS ============ -->
+<section class="secao secao--cinza duvidas" id="duvidas">
+  <div class="caixa duvidas__grade">
+    <div class="duvidas__fixo" data-ver>
+      <p class="olho">Perguntas frequentes</p>
+      <h2 class="titulo">
+        <span class="ln"><span class="ln__t">Antes de você</span></span>
+        <span class="ln"><span class="ln__t">perguntar.</span></span>
+      </h2>
+      <p class="duvidas__texto surge">Se a sua dúvida não estiver aqui, chama a gente no WhatsApp. Nenhuma pergunta é boba, a gente responde todas.</p>
+      <a class="cta cta--bordo duvidas__cta surge" style="--i:1" data-zap="Olá! Tenho uma dúvida sobre como comprar uma casa com a Casa+." href="#">Tirar dúvida no WhatsApp<svg class="icone"><use href="#i-zap"></use></svg></a>
+    </div>
+    <div class="faq" data-ver>
+      <div class="faq__item surge" style="--i:0">
+        <h3><button type="button" aria-expanded="true" aria-controls="faq-1">Posso financiar sendo autônomo ou MEI?<span class="faq__mais" aria-hidden="true"></span></button></h3>
+        <div class="faq__resp" id="faq-1"><div><p>Sim. A Caixa aceita renda de autônomo, MEI e trabalhador informal. Para comprovar, valem os extratos bancários dos últimos 3 meses, a declaração do imposto de renda, o DAS (MEI) ou uma declaração de renda feita por contador. A gente te orienta em cada documento.</p></div></div>
+      </div>
+      <div class="faq__item surge" style="--i:1">
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-2">Preciso ter o nome limpo?<span class="faq__mais" aria-hidden="true"></span></button></h3>
+        <div class="faq__resp" id="faq-2"><div><p>Sim, ter o nome limpo é fundamental. A Caixa consulta o CPF no SPC/Serasa e no CADIN, e dívidas em aberto impedem a aprovação. Antes de qualquer consulta formal, a gente faz uma pré-análise gratuita e sigilosa para avaliar a sua situação.</p></div></div>
+      </div>
+      <div class="faq__item surge" style="--i:2">
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-3">Qual é o valor da entrada?<span class="faq__mais" aria-hidden="true"></span></button></h3>
+        <div class="faq__resp" id="faq-3"><div><p>A entrada mínima é de 20% do valor do imóvel. O FGTS pode cobrir esse valor, todo ou em parte: se o saldo for suficiente, você não precisa ter dinheiro guardado. O subsídio do governo é abatido antes do cálculo, o que reduz ainda mais o valor financiado.</p></div></div>
+      </div>
+      <div class="faq__item surge" style="--i:3">
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-4">Quanto tempo leva do cadastro até a chave?<span class="faq__mais" aria-hidden="true"></span></button></h3>
+        <div class="faq__resp" id="faq-4"><div><p>Em média, de 45 a 90 dias para casas prontas. A aprovação de crédito na Caixa leva de 5 a 20 dias úteis. Depois vêm a assinatura do contrato, a vistoria e o registro em cartório. A Casa+ acompanha cada etapa para não haver atraso desnecessário.</p></div></div>
+      </div>
+      <div class="faq__item surge" style="--i:4">
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-5">A parcela pode ser menor que o meu aluguel?<span class="faq__mais" aria-hidden="true"></span></button></h3>
+        <div class="faq__resp" id="faq-5"><div><p>Na maioria dos casos das Faixas 1 e 2, sim. Com subsídio de até R$ 49.500 do governo federal e juros a partir de 4% ao ano, a parcela costuma ser igual ou menor que o aluguel. E cada pagamento é um passo para a casa ser sua. Simule para ver o seu número.</p></div></div>
+      </div>
+      <div class="faq__item surge" style="--i:5">
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-6">E se depois eu quiser vender o imóvel?<span class="faq__mais" aria-hidden="true"></span></button></h3>
+        <div class="faq__resp" id="faq-6"><div><p>Você pode vender, mas existem regras. Na Faixa 1, com o financiamento ativo, a venda depende de quitar ou de ter autorização da Caixa. Nas Faixas 2, 3 e 4, é possível transferir o financiamento para o comprador, com aprovação da Caixa. Importante: alugar o imóvel é proibido enquanto o financiamento estiver ativo, em qualquer faixa. A casa deve ser a sua moradia.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CHAMADA FINAL ============ -->
+<section class="secao secao--bordo final" id="contato">
+  <svg class="serra serra--topo" aria-hidden="true"><rect width="100%" height="100%" fill="url(#serra-bordo)"></rect></svg>
+  <span class="final__grafismo" data-grafismo aria-hidden="true"></span>
+  <div class="caixa" data-ver>
+    <h2 class="titulo titulo--grande">
+      <span class="ln"><span class="ln__t">Daqui a</span></span>
+      <span class="ln"><span class="ln__t">12 meses você</span></span>
+      <span class="ln"><span class="ln__t">pode estar na</span></span>
+      <span class="ln"><span class="ln__t">sua casa.</span></span>
+    </h2>
+    <p class="final__texto surge">Ou pagando mais 12 meses de aluguel. A decisão começa com uma conversa de 10 minutos.</p>
+    <div class="final__acoes surge" style="--i:1">
+      <a class="cta cta--branco" href="#simulador">Simular minha casa agora<svg class="icone"><use href="#i-seta"></use></svg></a>
+      <a class="cta cta--contorno" data-zap href="#">Falar no WhatsApp<svg class="icone"><use href="#i-zap"></use></svg></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ RODAPÉ ============ -->
+<footer class="rodape">
+  <div class="caixa">
+    <div class="rodape__grade">
+      <div class="rodape__marca">
+        <span class="rodape__logo" data-logo="slogan"></span>
+        <p>Especialistas em Minha Casa Minha Vida.<br>Palmas, Tocantins. 6 anos de mercado.</p>
+        <div class="rodape__redes">
+          <a href="https://www.instagram.com/casamais.to/" target="_blank" rel="noopener" aria-label="Instagram da Casa+"><svg class="icone"><use href="#i-insta"></use></svg></a>
+          <a data-zap href="#" aria-label="WhatsApp da Casa+"><svg class="icone"><use href="#i-zap"></use></svg></a>
+          <a href="mailto:casamais.incorp@gmail.com" aria-label="E-mail da Casa+"><svg class="icone"><use href="#i-email"></use></svg></a>
+        </div>
+      </div>
+      <div>
+        <h2 class="rodape__titulo">Navegar</h2>
+        <ul class="rodape__lista">
+          <li><a href="#casas">Casas disponíveis</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#simulador">Simular financiamento</a></li>
+          <li><a href="#time">Nosso time</a></li>
+          <li><a href="#entregas">Entregas</a></li>
+          <li><a href="#duvidas">Perguntas frequentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="rodape__titulo">Contato</h2>
+        <ul class="rodape__lista rodape__lista--icones">
+          <li><a href="https://maps.app.goo.gl/mLRBaXd5W54hVti7A" target="_blank" rel="noopener"><svg class="icone"><use href="#i-local"></use></svg>Palmas, TO</a></li>
+          <li><a data-zap href="#"><svg class="icone"><use href="#i-zap"></use></svg><span data-fone>(63) 99232-4571</span></a></li>
+          <li><a href="mailto:casamais.incorp@gmail.com"><svg class="icone"><use href="#i-email"></use></svg>casamais.incorp@gmail.com</a></li>
+          <li><span><svg class="icone"><use href="#i-relogio"></use></svg>Segunda a sexta, das 8h às 18h</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="rodape__titulo">Credenciamentos</h2>
+        <ul class="rodape__lista">
+          <li>Habilitada pela Caixa</li>
+          <li>Programa Minha Casa Minha Vida</li>
+          <li>CNPJ 62.420.863/0001-75</li>
+        </ul>
+        <span class="rodape__selo" data-selo></span>
+      </div>
+    </div>
+    <div class="rodape__fim">
+      <p>© <span id="ano">2026</span> Casa+. Todos os direitos reservados.</p>
+      <p>Desenvolvido por <a href="https://links-bzl.netlify.app/" target="_blank" rel="noopener">BZL</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="zap-fixo" data-zap href="#" aria-label="Falar com a gente no WhatsApp"><svg class="icone"><use href="#i-zap"></use></svg></a>
+
+<script src="config.js?v=5"></script>
+<script src="assets/js/marca.js"></script>
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/vendor/lenis.min.js"></script>
+<script src="assets/js/site.js?v=14"></script>
 </body>
 </html>

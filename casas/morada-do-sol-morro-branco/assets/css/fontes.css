@@ -1,0 +1,8 @@
+/* Fontes hospedadas junto com o site, para carregar rápido no 4G.
+   Montserrat é a substituta da Neue Gothama prevista no briefing.
+   Se tiver os arquivos licenciados da Neue Gothama, declare aqui um @font-face
+   com font-family "Neue Gothama" e ela passa a ser usada nos títulos. */
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fontes/montserrat-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 800; font-display: swap; src: url("../fontes/montserrat-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fontes/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fontes/inter-latin-500-normal.woff2") format("woff2"); }
